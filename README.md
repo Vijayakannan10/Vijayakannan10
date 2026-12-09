@@ -41,10 +41,7 @@
 
 ## 🎬 Video editing
 
-Short-form reels for local businesses, edited with AI tools, Remotion and CapCut.
-<!-- VIDEO:START - Claude adds reel links here: - [Reel title](public link) - what I did -->
-- Showreel coming soon
-<!-- VIDEO:END -->
+I also edit short-form videos (reels) for local businesses using AI tools and Remotion.
 
 ## 🏆 Achievements
 
