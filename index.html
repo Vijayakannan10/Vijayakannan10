@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vijayakannan S - daily updates</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --text:#e8e8ea; --muted:#9aa0aa; --accent:#7cc4ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,"Noto Sans Tamil",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  main { max-width:760px; margin:0 auto; padding:32px 18px 64px; }
+  h1 { font-size:clamp(28px,7vw,44px); margin:0 0 6px; }
+  .muted { color:var(--muted); }
+  section { margin-top:36px; }
+  h2 { font-size:20px; border-bottom:1px solid #2a2e37; padding-bottom:6px; }
+  .card { background:var(--card); border-radius:12px; padding:16px; margin:12px 0; }
+  a { color:var(--accent); }
+  .links a { margin-right:14px; }
+  pre { white-space:pre-wrap; font-family:inherit; margin:0; }
+  .date { color:var(--accent); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Vijayakannan S</h1>
+  <p class="muted">AI & full-stack developer · Open to internships</p>
+  <p class="links"><a href="https://github.com/Vijayakannan10">GitHub</a><a href="https://www.linkedin.com/in/vijayakannan-s-6aa71a321">LinkedIn</a></p>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="card"><b><a href="https://github.com/Vijayakannan10/coldcatch">ColdCatch</a></b><br><span class="muted">Fish cold-room monitor with live sensors, alerts and an AI freshness check.</span></div>
+    <div class="card"><b><a href="https://github.com/Vijayakannan10/kare-attendance">KARE Attendance</a></b><br><span class="muted">Face-recognition attendance from class photos, with Excel reports.</span></div>
+    <div class="card"><b><a href="https://github.com/Vijayakannan10/DocuChat">DocuChat</a></b><br><span class="muted">Ask your PDFs a question, get the exact line and page.</span></div>
+    <p><a href="https://vijayakannan10.github.io/portfolio/">All projects on my portfolio →</a></p>
+  </section>
+
+  <section>
+    <h2>Daily updates</h2>
+    <div id="updates" class="muted">Loading…</div>
+  </section>
+</main>
+<script>
+fetch('updates.json').then(r => r.json()).then(list => {
+  const box = document.getElementById('updates');
+  if (!list.length) { box.textContent = 'Coming soon.'; return; }
+  box.innerHTML = '';
+  list.forEach(u => {
+    const d = document.createElement('div'); d.className = 'card';
+    const h = document.createElement('div'); h.className = 'date'; h.textContent = u.date;
+    const p = document.createElement('pre'); p.textContent = u.text.replace(/^# .*\n+/, '').replace(/\*\*/g, '');
+    d.append(h, p); box.append(d);
+  });
+}).catch(() => { document.getElementById('updates').textContent = 'Coming soon.'; });
+</script>
+</body>
+</html>
