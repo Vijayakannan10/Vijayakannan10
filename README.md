@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://vijayakannan10.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-visit-7cc4ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/vijayakannan-s-6aa71a321"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/vijayakannan10"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://vijayakannan10.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-b57cff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
   <img src="https://img.shields.io/badge/Open_to-internships-2ea44f?style=for-the-badge" alt="Open to internships">
 </p>
@@ -72,4 +72,4 @@ What I worked on recently (updated automatically from my daily log):
 </p>
 -->
 
-<p align="center"><i>Building something every day. Let's talk: <a href="https://www.linkedin.com/in/vijayakannan-s-6aa71a321">LinkedIn</a></i></p>
+<p align="center"><i>Building something every day. Let's talk: <a href="https://www.linkedin.com/in/vijayakannan10">LinkedIn</a></i></p>
